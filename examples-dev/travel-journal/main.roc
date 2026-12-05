@@ -1,4 +1,4 @@
-app [main!] { pf: platform "../../platform/main.roc", roc: "nightly-2026-11-23-b5c77fc" }
+app [main!] { pf: platform "../../platform/main.roc", roc: "nightly-2026-12-05-6dcdf8d" }
 
 import pf.Html
 import pf.HtmlAttributes exposing [lang]
