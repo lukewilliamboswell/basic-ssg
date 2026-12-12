@@ -1,4 +1,4 @@
-app [main!] { pf: platform "../../platform/main.roc", roc: "nightly-2026-11-23-b5c77fc" }
+app [main!] { pf: platform "../../platform/main.roc", roc: "nightly-2026-12-12-a6ebb0e" }
 
 import pf.SSG
 import pf.Path
