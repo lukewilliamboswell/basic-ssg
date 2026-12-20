@@ -44,7 +44,7 @@ jobs:
           ROC_DOCS_URL_ROOT=/basic-ssg/main roc docs --output=pages-site/main platform/main.roc
           python3 scripts/enhance_docs_site.py pages-site
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v5
+        uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: pages-site
       - name: Deploy Pages
